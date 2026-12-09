@@ -1,0 +1,17 @@
+{
+  "name": "worldtv-whatsapp-ai-demo",
+  "version": "1.0.0",
+  "description": "MVP Agente Inteligente de Ventas y Soporte por WhatsApp para WorldTV Colombia (Call Center Sión S.A.S.)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
+

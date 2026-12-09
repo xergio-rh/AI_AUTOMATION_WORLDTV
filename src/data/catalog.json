@@ -1,0 +1,638 @@
+{
+  "brand": {
+    "name": "WorldTV Colombia",
+    "operator": "Call Center Sión S.A.S.",
+    "nit": "900516873",
+    "website": "https://www.worldtv.com.co/",
+    "businessHours": "Lunes a Sábado desde las 9:00 AM",
+    "bankAccount": {
+      "bank": "Bancolombia",
+      "type": "Cuenta de Ahorros",
+      "number": "55182514518",
+      "holder": "CALL CENTER SION S.A.S",
+      "nit": "900516873"
+    }
+  },
+  "totalProducts": 21,
+  "products": {
+    "hot-slim-hombre-camisilla-reductora": {
+      "id": 9152802881710,
+      "handle": "hot-slim-hombre-camisilla-reductora",
+      "name": "Hot Slim Hombre - Camisilla Reductora",
+      "productType": "Bienestar WorldTV",
+      "url": "https://www.worldtv.com.co/products/hot-slim-hombre-camisilla-reductora",
+      "tags": [],
+      "description": "Moldea tu silueta mientras te mantienes en movimiento Potencia tu entrenamiento y tus actividades diarias con la Camisilla Hot Slim para Hombre. Su innovadora tecnología de Poliuretano Térmico Fit ayuda a aumentar la sudoración de forma natural, favoreciendo el efecto térmico mientras moldea visualmente el abdomen y mejora la silueta desde el primer uso. Ligera, cómoda y discreta, está diseñada para acompañarte en el gimnasio, el trabajo o cualquier actividad física. Su tejido de compresión se ajusta al cuerpo sin limitar el movimiento, ayudando a mantener una apariencia más firme y estilizada durante todo el día. ✔ Tecnología Térmico Fit de última generación ✔ Ayuda a aumentar la sudoración durante la actividad física ✔ Efecto moldeador y ",
+      "variants": [
+        {
+          "title": "S-M",
+          "price": "$114.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "hot-slim-dama-pantalon-reductor": {
+      "id": 9152806289582,
+      "handle": "hot-slim-dama-pantalon-reductor",
+      "name": "Hot Slim Dama - Pantalón Reductor",
+      "productType": "Bienestar WorldTV",
+      "url": "https://www.worldtv.com.co/products/hot-slim-dama-pantalon-reductor",
+      "tags": [],
+      "description": "Moldea tu silueta mientras sigues en movimiento El Pantalón Hot Slim combina tecnología térmica avanzada y compresión inteligente para acompañarte durante tus entrenamientos y actividades diarias. Su tejido de Poliuretano Térmico Fit ayuda a potenciar el efecto térmico natural del cuerpo, mientras su diseño cómodo y flexible contribuye a estilizar visualmente la figura desde el primer uso. Ligero, discreto y confortable, se adapta fácilmente a tu rutina, ayudando a mejorar la apariencia de la zona abdominal, cintura, caderas y piernas. Gracias a su banda antideslizante y ajuste ergonómico, permanece en su lugar para brindarte comodidad y confianza durante todo el día. ✔ Tecnología Térmico Fit de última generación ✔ Ayuda a potenciar el efec",
+      "variants": [
+        {
+          "title": "S-M",
+          "price": "$114.900 COP",
+          "available": true
+        },
+        {
+          "title": "L-XL",
+          "price": "$114.900 COP",
+          "available": true
+        },
+        {
+          "title": "2XL-3XL",
+          "price": "$114.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "cinturilla-reductora-dama-power-belt": {
+      "id": 9152808222894,
+      "handle": "cinturilla-reductora-dama-power-belt",
+      "name": "Cinturilla Reductora Dama Power Belt",
+      "productType": "Bienestar WorldTV",
+      "url": "https://www.worldtv.com.co/products/cinturilla-reductora-dama-power-belt",
+      "tags": [],
+      "description": "Define tu cintura desde el primer momento La Power Belt es una cinturilla de compresión diseñada para hombres y mujeres que buscan una cintura más definida y una apariencia más estilizada. Su sistema de doble ajuste con velcro proporciona una compresión firme y confortable que ayuda a moldear visualmente el abdomen, la cintura y la zona media del cuerpo desde el primer uso. Ligera, cómoda y adaptable a diferentes tipos de cuerpo, puede utilizarse durante las actividades diarias o como complemento de tus rutinas de ejercicio. Su diseño anatómico brinda un ajuste seguro y discreto, ayudándote a sentir mayor confianza y comodidad durante todo el día. ✔ Doble banda de compresión para un mejor ajuste ✔ Ayuda a definir visualmente la cintura y el",
+      "variants": [
+        {
+          "title": "2XS",
+          "price": "$163.900 COP",
+          "available": true
+        },
+        {
+          "title": "XS",
+          "price": "$163.900 COP",
+          "available": true
+        },
+        {
+          "title": "S",
+          "price": "$163.900 COP",
+          "available": true
+        },
+        {
+          "title": "M",
+          "price": "$163.900 COP",
+          "available": false
+        },
+        {
+          "title": "L",
+          "price": "$163.900 COP",
+          "available": true
+        },
+        {
+          "title": "XL",
+          "price": "$163.900 COP",
+          "available": true
+        },
+        {
+          "title": "2XL",
+          "price": "$163.900 COP",
+          "available": true
+        },
+        {
+          "title": "3XL",
+          "price": "$163.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "cinturilla-sport-styliza-mujer": {
+      "id": 9151593742510,
+      "handle": "cinturilla-sport-styliza-mujer",
+      "name": "Cinturilla Sport Styliza Mujer",
+      "productType": "Bienestar WorldTV",
+      "url": "https://www.worldtv.com.co/products/cinturilla-sport-styliza-mujer",
+      "tags": [],
+      "description": "La silueta que deseas comienza hoy. Diseñada para ayudarte a lucir una silueta más estilizada y armoniosa, esta faja de compresión moldea la cintura, aplana el abdomen y brinda soporte en la zona lumbar. Su diseño cómodo y discreto permite usarla bajo la ropa o durante actividades diarias, ayudándote a sentirte más segura, cómoda y confiada en cada momento. COMPONENTES Fabricada con una combinación de látex termal y algodón , incorpora soportes laterales y posteriores que ayudan a mantener su forma y brindar un ajuste uniforme. Cuenta con doble línea de broches invisibles , costuras mínimas y un diseño anatómico que se adapta al cuerpo para ofrecer comodidad y compresión efectiva durante el uso diario.",
+      "variants": [
+        {
+          "title": "L / Fucsia",
+          "price": "$94.400 COP",
+          "available": true
+        },
+        {
+          "title": "L / Azul",
+          "price": "$94.400 COP",
+          "available": true
+        },
+        {
+          "title": "XL / Fucsia",
+          "price": "$94.400 COP",
+          "available": true
+        },
+        {
+          "title": "XL / Azul",
+          "price": "$94.400 COP",
+          "available": true
+        },
+        {
+          "title": "2XL / Fucsia",
+          "price": "$94.400 COP",
+          "available": true
+        },
+        {
+          "title": "2XL / Azul",
+          "price": "$94.400 COP",
+          "available": true
+        }
+      ]
+    },
+    "chaleco-hot-slim-sauna-hombre": {
+      "id": 9151583420590,
+      "handle": "chaleco-hot-slim-sauna-hombre",
+      "name": "Hombre Chaleco Sauna",
+      "productType": "Bienestar WorldTV",
+      "url": "https://www.worldtv.com.co/products/chaleco-hot-slim-sauna-hombre",
+      "tags": [],
+      "description": "Moldea tu figura mientras realizas tus actividades diarias Este chaleco reductor para hombre está diseñado para brindar compresión, soporte y comodidad durante el día. Elaborado en Neotex de última generación , ayuda a incrementar la temperatura corporal y favorecer la sudoración, acompañándote en tu rutina diaria, actividades físicas o momentos de descanso. Su diseño discreto permite usarlo bajo la ropa sin que se note, mientras contribuye a definir abdomen y espalda para una apariencia más estilizada. Una prenda ideal para quienes desean sentirse más seguros, potenciar sus esfuerzos y avanzar hacia sus objetivos de bienestar y cuidado personal. COMPONENTES Elaborado con Neotex de compresión , una fibra de última generación diseñada para f",
+      "variants": [
+        {
+          "title": "M",
+          "price": "$164.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "pantalon-sauna-styliza": {
+      "id": 9151584829614,
+      "handle": "pantalon-sauna-styliza",
+      "name": "Pantalón Sauna Styliza",
+      "productType": "Bienestar WorldTV",
+      "url": "https://www.worldtv.com.co/products/pantalon-sauna-styliza",
+      "tags": [],
+      "description": "Diseñado para acompañarte en tu rutina diaria, este pantalón sauna ayuda a incrementar la sudoración y brinda soporte en la zona abdominal, cintura y piernas. Su ajuste cómodo y discreto permite usarlo durante actividades cotidianas o ejercicio, favoreciendo una apariencia más estilizada y una mayor sensación de bienestar mientras te mantienes en movimiento. COMPONENTES Elaborado con Neotex de compresión , una fibra de última generación que favorece la sudoración y se adapta cómodamente al cuerpo. Su diseño de cintura alta proporciona mayor cobertura y soporte, mientras que su material transpirable e hipoalergénico ofrece comodidad y libertad de movimiento durante el uso diario.",
+      "variants": [
+        {
+          "title": "S",
+          "price": "$164.900 COP",
+          "available": true
+        },
+        {
+          "title": "M",
+          "price": "$164.900 COP",
+          "available": true
+        },
+        {
+          "title": "L",
+          "price": "$164.900 COP",
+          "available": true
+        },
+        {
+          "title": "XL",
+          "price": "$164.900 COP",
+          "available": true
+        },
+        {
+          "title": "2XL",
+          "price": "$164.900 COP",
+          "available": true
+        },
+        {
+          "title": "3XL",
+          "price": "$164.900 COP",
+          "available": true
+        },
+        {
+          "title": "4XL",
+          "price": "$164.900 COP",
+          "available": true
+        },
+        {
+          "title": "5XL",
+          "price": "$164.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "chaleco-slim-sauna-dama": {
+      "id": 9151580340398,
+      "handle": "chaleco-slim-sauna-dama",
+      "name": "Hot Slim Dama Camisilla Reductora",
+      "productType": "Bienestar WorldTV",
+      "url": "https://www.worldtv.com.co/products/chaleco-slim-sauna-dama",
+      "tags": [],
+      "description": "✨ Moldea tu figura, potencia tu confianza Descubre el chaleco reductor diseñado para acompañarte cada día en el camino hacia la silueta que deseas. Su tecnología de compresión ayuda a definir cintura, abdomen y espalda mientras favorece la sudoración y brinda soporte durante tus actividades diarias. Cómodo, transpirable y discreto bajo la ropa, se adapta a tu cuerpo para ayudarte a lucir una figura más estilizada y armoniosa desde las primeras posturas. Ideal para quienes buscan sentirse más seguras, potenciar sus resultados y convertir cada día en una oportunidad para verse y sentirse mejor. Elaborado con Neotex de compresión , una fibra de última generación diseñada para brindar soporte, favorecer la sudoración y adaptarse cómodamente al ",
+      "variants": [
+        {
+          "title": "S-M",
+          "price": "$114.900 COP",
+          "available": true
+        },
+        {
+          "title": "L-XL",
+          "price": "$114.900 COP",
+          "available": true
+        },
+        {
+          "title": "2XL-3XL",
+          "price": "$114.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "serum-facil-con-formula-unica-con-vitamina-c": {
+      "id": 9151041044654,
+      "handle": "serum-facil-con-formula-unica-con-vitamina-c",
+      "name": "Serum facil con fórmula única - con vitamina C",
+      "productType": "Bienestar WorldTV",
+      "url": "https://www.worldtv.com.co/products/serum-facil-con-formula-unica-con-vitamina-c",
+      "tags": [],
+      "description": "✨ Redescubre la luminosidad de tu piel Tu piel cuenta tu historia, pero no tiene por qué reflejar el paso del tiempo antes de que tú lo decidas. Serum Facial Vitamina C combina Vitamina C, Ácido Hialurónico y Vitamina E en una fórmula diseñada para acompañar tu rutina diaria de cuidado facial. Su textura ligera se absorbe fácilmente, ayudando a hidratar, revitalizar y devolverle a la piel una apariencia más luminosa, uniforme y saludable. Cada gota es una invitación a cuidar de ti, a regalarte unos minutos frente al espejo y a sentir la confianza que nace cuando tu piel luce fresca, hidratada y radiante.",
+      "variants": [
+        {
+          "title": "Una Unidad",
+          "price": "$99.500 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 2",
+          "price": "$174.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 3",
+          "price": "$249.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "cannabis-formula-unica-con-arnica-vainilla-colageno-y-cloruro-de-magnesio": {
+      "id": 9150947852462,
+      "handle": "cannabis-formula-unica-con-arnica-vainilla-colageno-y-cloruro-de-magnesio",
+      "name": "Cannabix – Fórmula Única con árnica, vainilla, colágeno y cloruro de magnesio.",
+      "productType": "Bienestar WorldTV",
+      "url": "https://www.worldtv.com.co/products/cannabis-formula-unica-con-arnica-vainilla-colageno-y-cloruro-de-magnesio",
+      "tags": [],
+      "description": "Vuelve a sentirte bien Hay días en los que el cuerpo pide una pausa. Un momento para relajarse, liberar tensiones y recuperar la sensación de bienestar que nos permite disfrutar cada movimiento. Cannabix es una crema de uso tópico elaborada con cannabidiol, árnica, vainilla, colágeno y cloruro de magnesio. Su fórmula está diseñada para acompañar tus rutinas de cuidado personal, brindando una agradable sensación de alivio y confort en zonas de tensión muscular y articular. ✨ Ideal para después de una jornada exigente, actividad física o simplemente cuando tu cuerpo necesita un poco más de atención.",
+      "variants": [
+        {
+          "title": "Una Unidad",
+          "price": "$64.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 2",
+          "price": "$114.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 3",
+          "price": "$164.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "citrato-de-magnesio-formula-unica-con-hierbas-aromaticas": {
+      "id": 9150170267822,
+      "handle": "citrato-de-magnesio-formula-unica-con-hierbas-aromaticas",
+      "name": "Citrato de Magnesio – Fórmula Única con hierbas aromáticas",
+      "productType": "Bienestar WorldTV",
+      "url": "https://www.worldtv.com.co/products/citrato-de-magnesio-formula-unica-con-hierbas-aromaticas",
+      "tags": [],
+      "description": "Fórmula líquida con citrato de magnesio, manzanilla y menta sabor naranja. Cuando tu cuerpo descansa mejor, tu energía también se renueva. Este Citrato de Magnesio es una mezcla líquida concentrada con 400 mg de citrato de magnesio por porción, acompañada de manzanilla y menta. Está diseñada para apoyar los niveles de energía, la relajación, el descanso, la función muscular y el bienestar general. Su presentación líquida facilita una rutina práctica y constante, ideal para quienes buscan cuidar su cuerpo y sentirse más tranquilos cada día.",
+      "variants": [
+        {
+          "title": "Una Unidad",
+          "price": "$84.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 2",
+          "price": "$144.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 3",
+          "price": "$184.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "colageno-marino-formula-unica-con-ajonjoli-curcuma-y-genjibre": {
+      "id": 9150163386542,
+      "handle": "colageno-marino-formula-unica-con-ajonjoli-curcuma-y-genjibre",
+      "name": "Colágeno Marino – Fórmula Única con ajonjoli, cúrcuma y genjibre",
+      "productType": "Bienestar WorldTV",
+      "url": "https://www.worldtv.com.co/products/colageno-marino-formula-unica-con-ajonjoli-curcuma-y-genjibre",
+      "tags": [],
+      "description": "Fórmula líquida con colágeno marino, cúrcuma, anjonjolí y jengibre. Cuando tu cuerpo se siente cuidado, tu bienestar también se refleja. Este Colágeno Marino es una bebida funcional líquida con colágeno marino, cúrcuma, anjonjolí y jengibre, diseñada para apoyar el bienestar de la piel, huesos, articulaciones, músculos y sistema digestivo. Su presentación líquida facilita una rutina práctica y constante, ideal para quienes desean cuidar su cuerpo desde adentro con ingredientes de origen natural.",
+      "variants": [
+        {
+          "title": "Una Unidad",
+          "price": "$84.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 2",
+          "price": "$144.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 3",
+          "price": "$184.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "inositol-en-polvo-con-biotina-acido-folico-y-vitamina-b12": {
+      "id": 9143963517102,
+      "handle": "inositol-en-polvo-con-biotina-acido-folico-y-vitamina-b12",
+      "name": "Inositol en polvo / con Biotina - Ácido Fólico y Vitamina B12",
+      "productType": "Productos Naturales",
+      "url": "https://www.worldtv.com.co/products/inositol-en-polvo-con-biotina-acido-folico-y-vitamina-b12",
+      "tags": [
+        "inositol"
+      ],
+      "description": "Fórmula en polvo con inositol, ácido fólico, biotina y vitaminas del complejo B. No es tu culpa, es tu metabolismo que necesita ayuda. Este Inositol está pensado para quienes sienten que hacen esfuerzos, pero su metabolismo no responde como antes. Su fórmula ayuda a apoyar el equilibrio de la glucosa en sangre, contribuyendo al control de los picos de azúcar que pueden influir en la ansiedad, el cansancio y la acumulación de grasa. Nuestra fórmula única de Inositol con ácido fólico, biotina y vitaminas del complejo B, es una opción práctica para acompañar tu rutina diaria, cuidar tu metabolismo desde adentro y sentir que tu cuerpo vuelve a trabajar a tu favor. Inositol World TV, un aliado para acompañar tu bienestar metabólico y hormonal co",
+      "variants": [
+        {
+          "title": "Una unidad",
+          "price": "$94.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 2",
+          "price": "$164.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 3",
+          "price": "$214.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "resveratrol-500-ml-formula-unica": {
+      "id": 8810467655854,
+      "handle": "resveratrol-500-ml-formula-unica",
+      "name": "Resveratrol 500 ml – Fórmula Única",
+      "productType": "Bienestar WorldTV",
+      "url": "https://www.worldtv.com.co/products/resveratrol-500-ml-formula-unica",
+      "tags": [],
+      "description": "Fórmula líquida con resveratrol, colágeno hidrolizado, biotina y fibra prebiótica. Proteger tu corazón y mente es el primer paso hacia una vida plena y saludable Resveratrol es una bebida funcional líquida que combina este potente antioxidante con colágeno hidrolizado, biotina y fibra prebiótica. Su fórmula está diseñada para apoyar la salud cardiovascular, proteger las células del daño oxidativo y contribuir al cuidado de la piel y el cabello. Con ingredientes naturales como uvas, ciruelas y cacahuates, y sin azúcares añadidos, es una opción práctica y deliciosa para quienes desean sentirse protegidos desde adentro.",
+      "variants": [
+        {
+          "title": "Una Unidad",
+          "price": "$101.500 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 2",
+          "price": "$144.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 3",
+          "price": "$194.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "cloruro-500-gr-formula-unica": {
+      "id": 8810467917998,
+      "handle": "cloruro-500-gr-formula-unica",
+      "name": "Cloruro 500 gr Formula Única",
+      "productType": "Bebida funcional",
+      "url": "https://www.worldtv.com.co/products/cloruro-500-gr-formula-unica",
+      "tags": [
+        "amalaki",
+        "biotina",
+        "cabello",
+        "colágeno",
+        "nutición",
+        "piel",
+        "vitalidad"
+      ],
+      "description": "Fórmula líquida con colágeno, vitaminas y extracto de té sabor uva. Cuando tu cuerpo se siente fuerte, tu confianza también florece. Este Cloruro es una bebida funcional líquida con colágeno hidrolizado, vitaminas del complejo B y extracto de té, diseñada para apoyar el bienestar de tus articulaciones, huesos, piel y sistema digestivo. Su presentación líquida facilita la absorción y es ideal para quienes desean cuidar su cuerpo con una rutina práctica y constante.",
+      "variants": [
+        {
+          "title": "Una Unidad",
+          "price": "$84.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 2",
+          "price": "$144.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 3",
+          "price": "$184.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "melena-de-leon-en-polvo-formula-unica-sabor-a-capuchino": {
+      "id": 8806366511278,
+      "handle": "melena-de-leon-en-polvo-formula-unica-sabor-a-capuchino",
+      "name": "Melena de León en Polvo Formula Única - Sabor a capuchino",
+      "productType": "Productos Naturales",
+      "url": "https://www.worldtv.com.co/products/melena-de-leon-en-polvo-formula-unica-sabor-a-capuchino",
+      "tags": [
+        "melena de leon"
+      ],
+      "description": "Potente mezcla de Melena de León, Ganoderma y Shitake con complejo B y vitamina C. 0% azúcar añadida. 30 porciones. Descubre la fuerza de la naturaleza en tu rutina diaria. Melena de León World TV es una mezcla en polvo con sabor capuchino, formulada a base de hongos funcionales como Melena de León, Ganoderma y Shitake, combinados con complejo B y vitamina C. Ideal para quienes buscan apoyar su bienestar integral con ingredientes de origen natural. ✔ Fórmula con 3 hongos funcionales en cada porción: • Melena de León (1.500 mg) • Ganoderma Lucidum (700 mg) • Hongo Shitake (3.000 mg) ✔ Fortificado con vitaminas esenciales: • Complejo B (B1, B2, B3, B6, B12) • Vitamina C",
+      "variants": [
+        {
+          "title": "Una unidad",
+          "price": "$94.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 2",
+          "price": "$164.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 3",
+          "price": "$214.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "relax-vision-sky-gafas-con-filtro-azul-uv-400-y-antirreflejo-world-tv": {
+      "id": 8736339427502,
+      "handle": "relax-vision-sky-gafas-con-filtro-azul-uv-400-y-antirreflejo-world-tv",
+      "name": "Relax Vision Sky – Gafas con filtro azul, UV 400 y antirreflejo – World TV",
+      "productType": "Bebida funcional",
+      "url": "https://www.worldtv.com.co/products/relax-vision-sky-gafas-con-filtro-azul-uv-400-y-antirreflejo-world-tv",
+      "tags": [
+        "amalaki",
+        "biotina",
+        "cabello",
+        "colágeno",
+        "nutición",
+        "piel",
+        "vitalidad"
+      ],
+      "description": "Lentes con protección UV 400, filtro de luz azul y capa antirreflejo. Protege tu visión hoy y sigue mirando el mundo con claridad y bienestar. Relax Vision Sky combina protección avanzada contra la luz azul y los rayos UV 400 en un diseño liviano y moderno. Sus lentes con tratamiento antirreflejo ayudan a reducir la fatiga ocular, mejorar el confort visual y proteger tus ojos en el uso prolongado de pantallas. Ideales para estudiar, trabajar o disfrutar de tus momentos frente a cualquier dispositivo.",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "$206.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "relax-vision-venturi-gafas-con-filtro-azul-uv-400-y-tecnologia-antirreflejo-world-tv": {
+      "id": 8736334839982,
+      "handle": "relax-vision-venturi-gafas-con-filtro-azul-uv-400-y-tecnologia-antirreflejo-world-tv",
+      "name": "Relax Vision Venturi – Gafas con filtro azul, UV 400 y tecnología antirreflejo – World TV",
+      "productType": "Bebida funcional",
+      "url": "https://www.worldtv.com.co/products/relax-vision-venturi-gafas-con-filtro-azul-uv-400-y-tecnologia-antirreflejo-world-tv",
+      "tags": [
+        "amalaki",
+        "biotina",
+        "cabello",
+        "colágeno",
+        "nutición",
+        "piel",
+        "vitalidad"
+      ],
+      "description": "Lentes con protección UV 400, filtro para luz azul y diseño ergonómico de alta comodidad. Tus ojos merecen descanso, protección y claridad en cada mirada. Relax Vision Venturi ofrece una protección avanzada para quienes buscan cuidar su visión frente al uso constante de pantallas. Equipadas con filtro de luz azul, protección UV 400 y tratamiento antirreflejo, ayudan a reducir la fatiga ocular y mejorar el confort visual. Su diseño ergonómico, liviano y unisex brinda comodidad para acompañarte en todas tus actividades diarias.",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "$204.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "relax-vision-premium-gafas-con-filtro-azul-uv-400-y-antirreflejo-world-tv-copia": {
+      "id": 8736327958702,
+      "handle": "relax-vision-premium-gafas-con-filtro-azul-uv-400-y-antirreflejo-world-tv-copia",
+      "name": "Relax Vision Chromax – Gafas con UV 400 y protección visual avanzada – World TV",
+      "productType": "Bebida funcional",
+      "url": "https://www.worldtv.com.co/products/relax-vision-premium-gafas-con-filtro-azul-uv-400-y-antirreflejo-world-tv-copia",
+      "tags": [
+        "amalaki",
+        "biotina",
+        "cabello",
+        "colágeno",
+        "nutición",
+        "piel",
+        "vitalidad"
+      ],
+      "description": "Adapta tu fórmula. Lentes con protección UV 400 y capa antirreflejo de alta precisión. Tu visión merece tecnología que la proteja en cada momento. Relax Vision Chromax ofrece una protección visual avanzada para quienes pasan largas horas frente a pantallas. Sus lentes incorporan protección UV 400 y tratamiento antirreflejo, ayudando a reducir la fatiga ocular y mejorar el confort visual. Con un diseño ergonómico y unisex, son ideales para el uso diario en entornos digitales.",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "$194.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "relax-vision-premium-gafas-con-filtro-uv-400-antirreflejo-y-proteccion-visual-world-tv-copia": {
+      "id": 8736321798318,
+      "handle": "relax-vision-premium-gafas-con-filtro-uv-400-antirreflejo-y-proteccion-visual-world-tv-copia",
+      "name": "Relax Vision Premium – Gafas con filtro azul, UV 400 y antirreflejo – World TV",
+      "productType": "Bebida funcional",
+      "url": "https://www.worldtv.com.co/products/relax-vision-premium-gafas-con-filtro-uv-400-antirreflejo-y-proteccion-visual-world-tv-copia",
+      "tags": [
+        "amalaki",
+        "biotina",
+        "cabello",
+        "colágeno",
+        "nutición",
+        "piel",
+        "vitalidad"
+      ],
+      "description": "Lentes con filtro de luz azul, protección UV 400, capa antirreflejo y armazón premium. Invertir en tu visión hoy es cuidar la claridad con la que verás tu mañana. Relax Vision Premium ofrece protección avanzada para tus ojos frente a la luz azul de pantallas y los rayos UV. Con lentes antirreflejo, filtro UV 400 y armazón de alta calidad, estas gafas reducen la fatiga visual, mejoran el confort al trabajar o leer y protegen tu visión todos los días. Diseño ligero, elegante y unisex.",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "$182.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "relax-vision-clasicas-lentes-de-proteccion-visual": {
+      "id": 8732688351406,
+      "handle": "relax-vision-clasicas-lentes-de-proteccion-visual",
+      "name": "Relax Vision Clásicas – Gafas con filtro UV 400, antirreflejo y protección visual – World TV",
+      "productType": "Bebida funcional",
+      "url": "https://www.worldtv.com.co/products/relax-vision-clasicas-lentes-de-proteccion-visual",
+      "tags": [
+        "gafas",
+        "lentes",
+        "proteccion visual",
+        "vision"
+      ],
+      "description": "Lentes con filtro UV 400, capa antirreflejo y protección para pantallas. Tu vista lo da todo por ti. Hoy, dale el descanso y la protección que merece. Tus ojos no son superhéroes… y aún así los obligamos a luchar todo el día contra pantallas brillantes, luces LED y sol inclemente. ¿El resultado? Cansancio, ardor y vista borrosa. ¡Basta ya! Es hora de darles un merecido descanso con las Relax Vision Clásicas . Ligeras, con estilo y súper protectoras. Porque ver bien y sentirte bien, también debería ser parte de tu rutina diaria. Tus ojos te lo van a agradecer (¡en HD!).",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "$169.900 COP",
+          "available": true
+        }
+      ]
+    },
+    "gamaki-bebida-funcional-con-extracto-de-amalaki-y-colageno-world-tv": {
+      "id": 8718291501230,
+      "handle": "gamaki-bebida-funcional-con-extracto-de-amalaki-y-colageno-world-tv",
+      "name": "Amalaki - Bebida funcional con extracto de té y colágeno / 500 gr",
+      "productType": "Bebida funcional",
+      "url": "https://www.worldtv.com.co/products/gamaki-bebida-funcional-con-extracto-de-amalaki-y-colageno-world-tv",
+      "tags": [
+        "amalaki",
+        "biotina",
+        "cabello",
+        "colágeno",
+        "nutición",
+        "piel",
+        "vitalidad"
+      ],
+      "description": "Fórmula líquida con extracto de Phyllanthus emblica, colágeno y vitaminas. Nutrir tu cuerpo con lo esencial también es una forma de quererte Amalaki es una bebida funcional líquida con extracto de amalaki, colágeno hidrolizado, biotina y vitaminas B, diseñada para apoyar tu energía, vitalidad y el cuidado de la piel y el cabello. Su fórmula natural, libre de azúcares añadidos, es ideal para quienes buscan antioxidantes y bienestar diario en una presentación práctica y de alta absorción.",
+      "variants": [
+        {
+          "title": "Una Unidad",
+          "price": "$74.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 2",
+          "price": "$124.900 COP",
+          "available": true
+        },
+        {
+          "title": "Paquete x 3",
+          "price": "$164.900 COP",
+          "available": true
+        }
+      ]
+    }
+  },
+  "callbellOverrides": {
+    "cloruro-500-gr-formula-unica": {
+      "note": "También manejamos Colasteel® Cloruro de Magnesio Líquido con Colágeno (500 ml, INVIMA RSA-0012879-2021): 1 Frasco $101.031, 2 Frascos $179.800, 3 Frascos $221.250."
+    }
+  },
+  "gifts": [
+    "Mascarilla facial",
+    "Perfilador cejas",
+    "Pastillero"
+  ],
+  "paymentMethods": [
+    "Contra entrega",
+    "Consignación Bancolombia",
+    "Crédito Addi o Sistecrédito"
+  ],
+  "callbellInboxes": {
+    "asesoras": "Asesoras (32505)",
+    "difusion": "Asesoras difusión (35759)",
+    "inositol": "INOSITOL PILOTO (74899)"
+  },
+  "medicalNote": "Si el cliente menciona embarazo, lactancia, insuficiencia renal o medicamentos recetados (como hipertensión/presión alta), aclarar con amabilidad que al ser un suplemento debe consultar primero con su médico tratante."
+}
