@@ -266,7 +266,8 @@
           "price": "$249.900 COP",
           "available": true
         }
-      ]
+      ],
+      "visual": "Frasco gotero pequeño vidrio ÁMBAR/CAFÉ con gotero negro y etiqueta NARANJA con blanco LEHUVENE-C Serum Vitamina C (20ml)"
     },
     "cannabis-formula-unica-con-arnica-vainilla-colageno-y-cloruro-de-magnesio": {
       "id": 9150947852462,
@@ -292,7 +293,8 @@
           "price": "$164.900 COP",
           "available": true
         }
-      ]
+      ],
+      "visual": "Caja rectangular BLANCA con franjas VERDE OSCURO arriba y abajo y hojas verdes, dice CANNABIX (crema 60g)"
     },
     "citrato-de-magnesio-formula-unica-con-hierbas-aromaticas": {
       "id": 9150170267822,
@@ -318,7 +320,8 @@
           "price": "$184.900 COP",
           "available": true
         }
-      ]
+      ],
+      "visual": "Botella líquida VERDE ESMERALDA con base blanca, tapa verde N3W L1F3, letras blancas grandes Mg CITRATO DE MAGNESIO (500ml)"
     },
     "colageno-marino-formula-unica-con-ajonjoli-curcuma-y-genjibre": {
       "id": 9150163386542,
@@ -344,7 +347,8 @@
           "price": "$184.900 COP",
           "available": true
         }
-      ]
+      ],
+      "visual": "Botella líquida TURQUESA/AGUAMARINA con dibujo de concha marina blanca, dice Colag-mar COLÁGENO MARINO (500ml)"
     },
     "inositol-en-polvo-con-biotina-acido-folico-y-vitamina-b12": {
       "id": 9143963517102,
@@ -372,7 +376,8 @@
           "price": "$214.900 COP",
           "available": true
         }
-      ]
+      ],
+      "visual": "Tarro cilíndrico MORADO/FUCSIA/LILA con blanco, tapa rosada-morada, dice OREBITOL e INOSITOL (600g polvo)"
     },
     "resveratrol-500-ml-formula-unica": {
       "id": 8810467655854,
@@ -398,7 +403,8 @@
           "price": "$194.900 COP",
           "available": true
         }
-      ]
+      ],
+      "visual": "Botella líquida MORADO/VIOLETA/UVA, tapa blanca-morada, dice REJUR RESVERATROL Y BIOTINA (500ml)"
     },
     "cloruro-500-gr-formula-unica": {
       "id": 8810467917998,
@@ -432,7 +438,8 @@
           "price": "$184.900 COP",
           "available": true
         }
-      ]
+      ],
+      "visual": "Botella líquida AZUL OSCURO/AZUL REY brillante, tapa azul, dice COLASTEEL en blanco y CLORURO DE MAGNESIO en amarillo (500ml)"
     },
     "melena-de-leon-en-polvo-formula-unica-sabor-a-capuchino": {
       "id": 8806366511278,
@@ -460,7 +467,8 @@
           "price": "$214.900 COP",
           "available": true
         }
-      ]
+      ],
+      "visual": "Tarro cilíndrico AMARILLO con blanco, tapa amarilla, letras negras MELENA DE LEÓN y SI100 (450g polvo)"
     },
     "relax-vision-sky-gafas-con-filtro-azul-uv-400-y-antirreflejo-world-tv": {
       "id": 8736339427502,
@@ -611,7 +619,8 @@
           "price": "$164.900 COP",
           "available": true
         }
-      ]
+      ],
+      "visual": "Botella líquida BLANCA con ondas ROJO/NARANJA abajo, tapa blanca, letras rojas GAMAKY (500ml)"
     }
   },
   "callbellOverrides": {

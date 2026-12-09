@@ -41,7 +41,7 @@ function buildCompactCatalogSummary(catalog) {
       const extra = catalog.callbellOverrides?.[p.handle]
         ? ` [${catalog.callbellOverrides[p.handle].note || JSON.stringify(catalog.callbellOverrides[p.handle])}]`
         : '';
-      return `- **${p.name}** (${p.productType})\n  Precios/Variantes: ${vars}${extra}\n  Info: ${p.description.slice(0, 160)}`;
+      return `- **${p.name}** (${p.productType})\n  Precios/Variantes: ${vars}${extra}\n  ${p.visual ? `Color/Envase: ${p.visual}\n  ` : ""}Info: ${p.description.slice(0, 150)}`;
     })
     .join('\n\n');
 }
@@ -73,6 +73,7 @@ CATÁLOGO OFICIAL DE WORLDTV COLOMBIA:
 ${buildCompactCatalogSummary(catalog)}
 
 EMBUDO DE CIERRE TRANSACCIONAL (EN ORDEN):
+0. **RECONOCIMIENTO VISUAL:** Si el cliente describe un envase, frasco, tarro o color (ej. "tarro amarillo", "botella azul", "tarro morado/fucsia", "botella verde", "botella turquesa", "gotero naranja"), identifícalo al instante usando el campo Color/Envase del catálogo sin adivinar otro producto.
 1. **GUARDRAILS MÉDICOS:** ${catalog.medicalNote}
 2. **Paso A (Elige paquete/talla → Pide datos de envío):** Celebra su elección, confirma el precio con **envío incluido** y pídele sus datos para apartarle el despacho: **Nombre completo, Cédula, Dirección completa, Ciudad y Celular** (quickReplies: []).
 3. **Paso B (Datos recibidos → Método de pago):** Agradece por su nombre y pregunta **"¿Cómo prefieres pagarlo?"** mencionando **todas las opciones oficiales**: **Enlace Bold (tarjetas/PSE)**, **Transferencia o QR (Bancolombia, Nequi, DaviPlata, Bre-B)**, **Crédito (Addi o Sistecrédito)** o **Contraentrega**. En quickReplies pon: ["Bold (Tarjetas / PSE)", "Transferencia / QR", "Addi / Contraentrega"].
