@@ -625,9 +625,10 @@
     "Pastillero"
   ],
   "paymentMethods": [
-    "Contra entrega",
-    "Consignación Bancolombia",
-    "Crédito Addi o Sistecrédito"
+    "Enlace Bold (Tarjetas Visa, Mastercard, Amex y PSE)",
+    "Transferencia o QR (Bancolombia, Nequi, DaviPlata, Bre-B)",
+    "Crédito a cuotas (Addi o Sistecrédito)",
+    "Pago contraentrega"
   ],
   "callbellInboxes": {
     "asesoras": "Asesoras (32505)",
