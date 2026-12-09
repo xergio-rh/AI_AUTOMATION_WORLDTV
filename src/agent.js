@@ -41,7 +41,7 @@ function buildCompactCatalogSummary(catalog) {
       const extra = catalog.callbellOverrides?.[p.handle]
         ? ` [También disponible: ${catalog.callbellOverrides[p.handle].note || JSON.stringify(catalog.callbellOverrides[p.handle])}]`
         : '';
-      return `- **${p.name}** (${p.productType})\n  Precios/Variantes: ${vars}${extra}\n  Características: ${p.description}`;
+      return `- **${p.name}** (${p.productType})\n  Precios/Variantes: ${vars}${extra}\n  Info: ${p.description.slice(0, 160)}`;
     })
     .join('\n\n');
 }
@@ -177,14 +177,13 @@ export async function runAgentTurn({ session, userMessage, businessHours, campai
   }
 
   const ai = new GoogleGenAI({ apiKey });
-  const primaryModel = process.env.GEMINI_MODEL?.trim() || 'gemini-3.5-flash-lite';
+  const primaryModel = process.env.GEMINI_MODEL?.trim() || 'gemini-flash-lite-latest';
   const candidateModels = [
     ...new Set([
       primaryModel,
-      'gemini-3.5-flash',
-      'gemini-3.1-flash-lite',
       'gemini-flash-lite-latest',
-      'gemini-2.5-flash-lite'
+      'gemini-3.5-flash-lite',
+      'gemini-3.5-flash'
     ])
   ];
 

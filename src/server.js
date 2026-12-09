@@ -54,7 +54,7 @@ function getOrCreateSession(sessionId, businessHours, campaign) {
 
 app.get('/api/health', (_req, res) => {
   const hasApiKey = Boolean(process.env.GEMINI_API_KEY?.trim());
-  const model = process.env.GEMINI_MODEL?.trim() || 'gemini-3.5-flash-lite';
+  const model = process.env.GEMINI_MODEL?.trim() || 'gemini-flash-lite-latest';
   const catalog = loadCatalog();
   res.json({
     ok: true,
@@ -183,7 +183,7 @@ app.post('/api/webhook/callbell', async (req, res) => {
 });
 
 app.listen(PORT, () => {
-  const model = process.env.GEMINI_MODEL?.trim() || 'gemini-3.5-flash-lite';
+  const model = process.env.GEMINI_MODEL?.trim() || 'gemini-flash-lite-latest';
   const keyStatus = process.env.GEMINI_API_KEY?.trim() ? 'CONFIGURADA' : 'NO CONFIGURADA';
   console.log(`\n🚀 WorldTV Colombia - Bot Enrutamiento & Ventas IA`);
   console.log(`   URL: http://localhost:${PORT}`);
