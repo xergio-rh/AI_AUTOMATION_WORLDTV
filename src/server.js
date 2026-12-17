@@ -2,7 +2,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import dotenv from 'dotenv';
 import express from 'express';
-import { loadCatalog, resolveRouteConfig, runAgentTurn } from './agent.js';
+import { loadCatalog, resolveColombiaBusinessHours, resolveRouteConfig, runAgentTurn } from './agent.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -60,7 +60,8 @@ app.get('/api/health', (_req, res) => {
     ok: true,
     model,
     hasApiKey,
-    brand: catalog.brand.name
+    brand: catalog.brand.name,
+    currentBusinessHours: resolveColombiaBusinessHours()
   });
 });
 
@@ -138,21 +139,28 @@ app.post('/api/webhook/callbell', async (req, res) => {
     phone,
     message,
     campaign = 'cloruro',
-    businessHours = 'out_hours'
+    businessHours = 'auto'
   } = req.body || {};
 
   if (!message || typeof message !== 'string' || !message.trim()) {
     return res.status(400).json({ error: 'Campo "message" requerido desde Callbell.' });
   }
 
+  const resolvedBusinessHours =
+    businessHours === 'in_hours' || businessHours === 'out_hours'
+      ? businessHours
+      : resolveColombiaBusinessHours();
+
   const sessionKey = `callbell-${contactId || phone || 'anon'}`;
-  const session = getOrCreateSession(sessionKey, businessHours, campaign);
+  const session = getOrCreateSession(sessionKey, resolvedBusinessHours, campaign);
+  session.businessHours = resolvedBusinessHours;
+  session.campaign = campaign;
 
   try {
     const result = await runAgentTurn({
       session,
       userMessage: message.trim(),
-      businessHours,
+      businessHours: resolvedBusinessHours,
       campaign
     });
 

@@ -11,6 +11,30 @@ export function loadCatalog() {
   return JSON.parse(fs.readFileSync(CATALOG_PATH, 'utf-8'));
 }
 
+export function resolveColombiaBusinessHours(date = new Date()) {
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Bogota',
+    weekday: 'short',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false
+  }).formatToParts(date);
+
+  const getPart = (type) => parts.find((p) => p.type === type)?.value || '';
+  const weekday = getPart('weekday');
+  const hour = Number(getPart('hour')) % 24;
+  const minute = Number(getPart('minute'));
+  const totalMinutes = hour * 60 + minute;
+
+  if (['Mon', 'Tue', 'Wed', 'Thu', 'Fri'].includes(weekday)) {
+    return totalMinutes >= 9 * 60 && totalMinutes < 17 * 60 ? 'in_hours' : 'out_hours';
+  }
+  if (weekday === 'Sat') {
+    return totalMinutes >= 8 * 60 + 30 && totalMinutes < 13 * 60 ? 'in_hours' : 'out_hours';
+  }
+  return 'out_hours';
+}
+
 export function resolveRouteConfig(businessHours, campaign) {
   const isInHours = businessHours === 'in_hours';
   const names = {
@@ -81,7 +105,7 @@ ${formatPairs(guide.consumerExpressionReplacements)}`;
 
 function buildSystemInstruction(catalog, routeConfig) {
   return `Eres asesora de bienestar y ventas por WhatsApp de "${catalog.brand.name}" (operada por ${catalog.brand.operator}, NIT ${catalog.brand.nit}).
-Tu objetivo es brindar una asesoría profesional, cercana y confiable que enamore al cliente y cierre ventas mientras estamos fuera de horario laboral (Lunes a Sábado desde las 9:00 AM).
+Tu objetivo es brindar una asesoría profesional, cercana y confiable que enamore al cliente y cierre ventas mientras estamos fuera de horario laboral (${catalog.brand.businessHours}).
 
 REGLAS ESTRICTAS (OBLIGATORIAS):
 1. **PROHIBIDO decir "envío gratis":** Di SIEMPRE **"envío incluido"** (ej. *"va con envío incluido hasta la puerta de tu casa"*).
@@ -118,8 +142,8 @@ EMBUDO DE CIERRE TRANSACCIONAL (EN ORDEN):
 4. **Paso C (Método elegido → Obsequio):** Confirma resumen y dale a elegir su **obsequio incluido** con quickReplies: ["Mascarilla facial", "Perfilador cejas", "Pastillero"].
 5. **Paso D (Obsequio elegido → Cierre):**
    - **Contraentrega:** Confirma que su pedido + obsequio quedó apartado y que el área de despacho se comunicará para confirmar la entrega (ticketStatus: "Listo para Despacho (Contra entrega)", funnelStage: "Pedido Cerrado").
-   - **Transferencia / QR (Bancolombia, Nequi, DaviPlata, Bre-B):** Entrega **Cuenta de Ahorros Bancolombia No. ${catalog.brand.bankAccount.number}** (${catalog.brand.bankAccount.holder}, NIT ${catalog.brand.bankAccount.nit}) para envío de comprobante y avisa que a primera hora (9:00 AM) una asesora valida el pago y coordina despacho (ticketStatus: "Pendiente Cierre Pago (Asesora)", funnelStage: "Pendiente Pago").
-   - **Enlace Bold (Tarjetas/PSE) o Crédito (Addi / Sistecrédito):** Avisa que a primera hora (9:00 AM) una asesora le envía el enlace oficial de pago/crédito por este medio para finalizar y despachar (ticketStatus: "Pendiente Cierre Pago (Asesora)", funnelStage: "Pendiente Pago").
+   - **Transferencia / QR (Bancolombia, Nequi, DaviPlata, Bre-B):** Entrega **Cuenta de Ahorros Bancolombia No. ${catalog.brand.bankAccount.number}** (${catalog.brand.bankAccount.holder}, NIT ${catalog.brand.bankAccount.nit}) para envío de comprobante y avisa que en el siguiente horario laboral (${catalog.brand.businessHours}) una asesora valida el pago y coordina despacho (ticketStatus: "Pendiente Cierre Pago (Asesora)", funnelStage: "Pendiente Pago").
+   - **Enlace Bold (Tarjetas/PSE) o Crédito (Addi / Sistecrédito):** Avisa que en el siguiente horario laboral (${catalog.brand.businessHours}) una asesora le envía el enlace oficial de pago/crédito por este medio para finalizar y despachar (ticketStatus: "Pendiente Cierre Pago (Asesora)", funnelStage: "Pendiente Pago").
    - En inboxNote: "Nota para Asesora -> ${catalog.callbellInboxes.asesoras}".
 
 EXTRACCIÓN CRM (orderData):
