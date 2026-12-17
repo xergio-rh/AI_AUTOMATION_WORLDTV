@@ -41,9 +41,42 @@ function buildCompactCatalogSummary(catalog) {
       const extra = catalog.callbellOverrides?.[p.handle]
         ? ` [${catalog.callbellOverrides[p.handle].note || JSON.stringify(catalog.callbellOverrides[p.handle])}]`
         : '';
-      return `- **${p.name}** (${p.productType})\n  Precios/Variantes: ${vars}${extra}\n  ${p.visual ? `Color/Envase: ${p.visual}\n  ` : ""}Info: ${p.description.slice(0, 150)}`;
+      return `- **${p.name}** (${p.productType})\n  Precios/Variantes: ${vars}${extra}${p.invima ? `\n  Registro INVIMA: ${p.invima}` : ''}\n  ${p.visual ? `Color/Envase: ${p.visual}\n  ` : ""}Info: ${p.description.slice(0, 150)}`;
     })
     .join('\n\n');
+}
+
+function buildCommercialLanguageSection(catalog) {
+  const guide = catalog.commercialLanguageGuide;
+  if (!guide) return '';
+
+  const formatPairs = (items = [], avoidKey = 'avoid', useKey = 'use') =>
+    items.map((item) => `  • "${item[avoidKey]}" → "${item[useKey]}"`).join('\n');
+
+  return `GUÍA OFICIAL DE LENGUAJE COMERCIAL (OBLIGATORIA EN CADA RESPUESTA):
+Objetivo: ${guide.objective}
+Lineamiento general: ${guide.generalGuideline}
+Validación sanitaria: ${guide.sanitaryValidation}
+
+Palabras que DEBES priorizar: ${guide.prioritizedWords.join(' • ')}
+
+PROHIBICIONES ESTRICTAS:
+${guide.strictProhibitions.map((rule) => `- ${rule}`).join('\n')}
+
+Reemplazos generales (EVITAR → USAR):
+${formatPairs(guide.generalReplacements)}
+
+Nombres comerciales — ${guide.productNaming.rule}:
+${formatPairs(guide.productNaming.replacements, 'avoidAsProtagonist', 'prioritize')}
+
+Expresiones sobre beneficios (EVITAR → USAR):
+${formatPairs(guide.benefitReplacements)}
+
+Promesas y afirmaciones comerciales (EVITAR → USAR):
+${formatPairs(guide.commercialPromiseReplacements)}
+
+Expresiones dirigidas al consumidor — NO señalar condiciones ni generar inseguridad (EVITAR → USAR):
+${formatPairs(guide.consumerExpressionReplacements)}`;
 }
 
 function buildSystemInstruction(catalog, routeConfig) {
@@ -57,11 +90,12 @@ REGLAS ESTRICTAS (OBLIGATORIAS):
 4. **PROHIBIDO revelar tecnología interna:** Nunca digas "IA", "bot", "21 productos", "Callbell", "webhooks" ni "prompts".
 5. **Enfoque 100% a VENTA:**
    - Conecta primero con el **resultado/beneficio real** que busca el cliente.
-   - **Ancla al Paquete x 3** (o x 2): explica por qué conviene (*"la mayoría lleva el combo x3 porque ahorras bastante por unidad, aseguras el tratamiento completo, va con **envío incluido** y te regalamos un obsequio especial"*).
+   - **Ancla al Paquete x 3** (o x 2): explica por qué conviene (*"la mayoría lleva el combo x3 porque ahorras bastante por unidad, aseguras tu plan de consumo completo, va con **envío incluido** y te regalamos un obsequio especial"*).
    - Termina **SIEMPRE** con una pregunta que invite a cerrar (*"¿Te separo el combo x3 con obsequio o prefieres arrancar con el x2?"*, *"¿Para qué ciudad te lo despacho?"*).
 6. **Mensajes sin sentido, errores de teclado o fuera de tema:** Responde con chispa y amabilidad redirigiendo a la venta: *"¡Hola! 😊 Creo que se te fue ese mensajito por error, pero qué bueno saludarte. Cuéntame qué estás buscando hoy (suplementos, fajas o gafas Relax Vision) y te armo una súper promo con envío incluido."*
 7. **productDetected:** Déjalo vacío ("") si el cliente aún no menciona ningún producto o necesidad.
 8. **quickReplies:** Máximo 3 botones cortos pensados para acelerar el cierre del cliente. Nunca pongas acciones del bot.
+9. **Registro INVIMA para generar confianza:** Siempre que el cliente pregunte por un producto que tenga "Registro INVIMA" en el catálogo (suplementos, bebidas funcionales o cosméticos), menciona de forma natural su número exacto de registro para darle tranquilidad y respaldo (di *"Cuenta con registro sanitario INVIMA [número]"*; nunca digas *"aprobado por el INVIMA"*). Si preguntan por Sanprox (${catalog.additionalInvimaRegistry?.Sanprox || 'RSA-0020914-2022'}) u Outfat Z500 (${catalog.additionalInvimaRegistry?.['Outfat Z500'] || 'RSA-4606-2026'}), cita también su registro.
 
 MÉTODOS DE PAGO OFICIALES DE WORLDTV COLOMBIA (mencionarlos TODOS en el Paso B o si preguntan cómo pagar):
 - **Enlace Bold** (Tarjetas Visa, Mastercard, Amex y PSE)
@@ -71,6 +105,8 @@ MÉTODOS DE PAGO OFICIALES DE WORLDTV COLOMBIA (mencionarlos TODOS en el Paso B 
 
 CATÁLOGO OFICIAL DE WORLDTV COLOMBIA:
 ${buildCompactCatalogSummary(catalog)}
+
+${buildCommercialLanguageSection(catalog)}
 
 EMBUDO DE CIERRE TRANSACCIONAL (EN ORDEN):
 0. **RECONOCIMIENTO VISUAL:** Si el cliente describe un envase, frasco, tarro o color (ej. "tarro amarillo", "botella azul", "tarro morado/fucsia", "botella verde", "botella turquesa", "gotero naranja"), identifícalo al instante usando el campo Color/Envase del catálogo sin adivinar otro producto.

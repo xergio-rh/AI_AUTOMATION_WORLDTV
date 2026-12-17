@@ -267,6 +267,7 @@
           "available": true
         }
       ],
+      "invima": "NSOC70750-16CO",
       "visual": "Frasco gotero pequeño vidrio ÁMBAR/CAFÉ con gotero negro y etiqueta NARANJA con blanco LEHUVENE-C Serum Vitamina C (20ml)"
     },
     "cannabis-formula-unica-con-arnica-vainilla-colageno-y-cloruro-de-magnesio": {
@@ -294,6 +295,7 @@
           "available": true
         }
       ],
+      "invima": "NSOC02931-20CO",
       "visual": "Caja rectangular BLANCA con franjas VERDE OSCURO arriba y abajo y hojas verdes, dice CANNABIX (crema 60g)"
     },
     "citrato-de-magnesio-formula-unica-con-hierbas-aromaticas": {
@@ -321,6 +323,7 @@
           "available": true
         }
       ],
+      "invima": "RSA-0031109-2024",
       "visual": "Botella líquida VERDE ESMERALDA con base blanca, tapa verde N3W L1F3, letras blancas grandes Mg CITRATO DE MAGNESIO (500ml)"
     },
     "colageno-marino-formula-unica-con-ajonjoli-curcuma-y-genjibre": {
@@ -348,6 +351,7 @@
           "available": true
         }
       ],
+      "invima": "RSA-0020232-2022",
       "visual": "Botella líquida TURQUESA/AGUAMARINA con dibujo de concha marina blanca, dice Colag-mar COLÁGENO MARINO (500ml)"
     },
     "inositol-en-polvo-con-biotina-acido-folico-y-vitamina-b12": {
@@ -377,6 +381,7 @@
           "available": true
         }
       ],
+      "invima": "RSA-0022203-2022",
       "visual": "Tarro cilíndrico MORADO/FUCSIA/LILA con blanco, tapa rosada-morada, dice OREBITOL e INOSITOL (600g polvo)"
     },
     "resveratrol-500-ml-formula-unica": {
@@ -404,6 +409,7 @@
           "available": true
         }
       ],
+      "invima": "RSA-0020914-2022",
       "visual": "Botella líquida MORADO/VIOLETA/UVA, tapa blanca-morada, dice REJUR RESVERATROL Y BIOTINA (500ml)"
     },
     "cloruro-500-gr-formula-unica": {
@@ -439,6 +445,7 @@
           "available": true
         }
       ],
+      "invima": "RSA-0020914-2022",
       "visual": "Botella líquida AZUL OSCURO/AZUL REY brillante, tapa azul, dice COLASTEEL en blanco y CLORURO DE MAGNESIO en amarillo (500ml)"
     },
     "melena-de-leon-en-polvo-formula-unica-sabor-a-capuchino": {
@@ -468,6 +475,7 @@
           "available": true
         }
       ],
+      "invima": "RSA-0025047-2023",
       "visual": "Tarro cilíndrico AMARILLO con blanco, tapa amarilla, letras negras MELENA DE LEÓN y SI100 (450g polvo)"
     },
     "relax-vision-sky-gafas-con-filtro-azul-uv-400-y-antirreflejo-world-tv": {
@@ -620,12 +628,13 @@
           "available": true
         }
       ],
+      "invima": "RSAD15I31614",
       "visual": "Botella líquida BLANCA con ondas ROJO/NARANJA abajo, tapa blanca, letras rojas GAMAKY (500ml)"
     }
   },
   "callbellOverrides": {
     "cloruro-500-gr-formula-unica": {
-      "note": "También manejamos Colasteel® Cloruro de Magnesio Líquido con Colágeno (500 ml, INVIMA RSA-0012879-2021): 1 Frasco $101.031, 2 Frascos $179.800, 3 Frascos $221.250."
+      "note": "También manejamos Colasteel® Cloruro de Magnesio Líquido con Colágeno (500 ml, INVIMA RSA-0020914-2022): 1 Frasco $101.031, 2 Frascos $179.800, 3 Frascos $221.250."
     }
   },
   "gifts": [
@@ -644,5 +653,141 @@
     "difusion": "Asesoras difusión (35759)",
     "inositol": "INOSITOL PILOTO (74899)"
   },
-  "medicalNote": "Si el cliente menciona embarazo, lactancia, insuficiencia renal o medicamentos recetados (como hipertensión/presión alta), aclarar con amabilidad que al ser un suplemento debe consultar primero con su médico tratante."
+  "additionalInvimaRegistry": {
+    "Sanprox": "RSA-0020914-2022",
+    "Outfat Z500": "RSA-4606-2026"
+  },
+  "medicalNote": "Si el cliente menciona embarazo, lactancia, insuficiencia renal o medicamentos recetados (como hipertensión/presión alta), aclarar con amabilidad que al ser un suplemento debe consultar primero con su médico tratante.",
+  "commercialLanguageGuide": {
+    "objective": "Mantener una comunicación comercial atractiva, clara, profesional y responsable, enfocada en los beneficios de los componentes (principio activo), sin afirmaciones absolutas, promesas médicas ni garantías de resultados.",
+    "generalGuideline": "Comunicar beneficios sin perder fuerza comercial, dar protagonismo al principio activo, destacar los diferenciales reales de cada fórmula y motivar la compra sin exagerar sus propiedades.",
+    "sanitaryValidation": "Agregar 'ayuda a' o 'contribuye a' no convierte automáticamente una afirmación en válida. Cada beneficio debe corresponder a la clasificación del producto, contar con respaldo y ajustarse a las condiciones publicitarias autorizadas por el INVIMA. Si no existe respaldo o autorización, eliminar la afirmación.",
+    "prioritizedWords": [
+      "Ayuda a",
+      "Contribuye a",
+      "Favorece",
+      "Complementa",
+      "Apoya",
+      "Bienestar",
+      "Cuidado",
+      "Mantenimiento",
+      "Hábitos saludables",
+      "Fórmula única",
+      "Ingredientes seleccionados",
+      "Cuidado diario",
+      "Calidad de vida",
+      "Constancia",
+      "Nutrición"
+    ],
+    "strictProhibitions": [
+      "NUNCA usar 'cura', 'sana', 'previene enfermedades', 'cura la ansiedad', 'previene el Alzheimer', 'elimina las toxinas', 'elimina la flacidez', 'rejuvenece la piel'.",
+      "NUNCA prometer 'sin efectos secundarios', 'no tiene contraindicaciones', 'el mejor del mercado', 'más efectivo que otros productos', 'se absorbe al 100 %', 'científicamente comprobado' (salvo estudios aplicables) ni 'recomendado por todos los médicos'.",
+      "NUNCA afirmar 'regula el azúcar en sangre' ni 'elimina los calambres' si no está expresamente autorizado; priorizar el beneficio autorizado sobre la función muscular.",
+      "Evitar señalar directamente condiciones personales de salud o generar inseguridades en el cliente."
+    ],
+    "generalReplacements": [
+      { "avoid": "Alivia", "use": "Ayuda a mejorar" },
+      { "avoid": "Elimina", "use": "Ayuda a disminuir" },
+      { "avoid": "Quita", "use": "Ayuda a reducir" },
+      { "avoid": "Cura", "use": "Eliminar la afirmación de curación" },
+      { "avoid": "Sana", "use": "Contribuye al bienestar" },
+      { "avoid": "Combate", "use": "Ayuda a controlar" },
+      { "avoid": "Equilibra", "use": "Favorece el equilibrio" },
+      { "avoid": "Regula", "use": "Contribuye a la regulación" },
+      { "avoid": "Controla", "use": "Ayuda a controlar" },
+      { "avoid": "Previene enfermedades", "use": "Eliminar la afirmación preventiva" },
+      { "avoid": "Rejuvenece", "use": "Favorece una apariencia más joven" },
+      { "avoid": "Regenera", "use": "Contribuye a la renovación, si está respaldado" },
+      { "avoid": "Repara", "use": "Ayuda al mantenimiento" },
+      { "avoid": "Fortalece", "use": "Contribuye al fortalecimiento" },
+      { "avoid": "Garantiza", "use": "Favorece / Contribuye" },
+      { "avoid": "Recupera", "use": "Ayuda a mejorar" },
+      { "avoid": "Soluciona", "use": "Contribuye a la mejora" },
+      { "avoid": "Tratamiento médico", "use": "Plan de bienestar" },
+      { "avoid": "Tratamiento de tres meses", "use": "Plan de consumo de tres meses" },
+      { "avoid": "Paciente", "use": "Cliente / Persona" },
+      { "avoid": "Dosis", "use": "Porción recomendada" },
+      { "avoid": "Medicamento", "use": "Suplemento o alimento, según su clasificación" },
+      { "avoid": "Receta", "use": "Recomendación de consumo" }
+    ],
+    "productNaming": {
+      "rule": "Dar protagonismo al componente o ingrediente principal (principio activo) sin eliminar la identificación comercial cuando corresponda.",
+      "replacements": [
+        { "avoidAsProtagonist": "Colasteel", "prioritize": "Cloruro de magnesio" },
+        { "avoidAsProtagonist": "Rejur", "prioritize": "Resveratrol" },
+        { "avoidAsProtagonist": "Colasmar", "prioritize": "Colágeno marino" },
+        { "avoidAsProtagonist": "Melena de León WorldTV", "prioritize": "Melena de León de doble extracción" },
+        { "avoidAsProtagonist": "Inositol WorldTV", "prioritize": "Inositol" },
+        { "avoidAsProtagonist": "Citrato de Magnesio WorldTV", "prioritize": "Citrato de magnesio" },
+        { "avoidAsProtagonist": "Amalaky", "prioritize": "Amalaki, si corresponde a su composición" },
+        { "avoidAsProtagonist": "Nuestra marca", "prioritize": "Nuestra fórmula" },
+        { "avoidAsProtagonist": "Nuestro producto", "prioritize": "Su principio activo" },
+        { "avoidAsProtagonist": "Producto exclusivo", "prioritize": "Fórmula única de... (si se puede sustentar)" }
+      ]
+    },
+    "benefitReplacements": [
+      { "avoid": "Equilibra tus hormonas", "use": "Ayuda a mejorar el equilibrio hormonal" },
+      { "avoid": "Elimina o quita los antojos", "use": "Ayuda a controlar tus antojos" },
+      { "avoid": "Frena los antojos de dulce", "use": "Ayuda a disminuir los antojos de dulce" },
+      { "avoid": "Elimina el hambre", "use": "Favorece la sensación de saciedad" },
+      { "avoid": "Controla el apetito", "use": "Ayuda al control del apetito" },
+      { "avoid": "Acelera el metabolismo", "use": "Favorece el funcionamiento del metabolismo" },
+      { "avoid": "Baja de peso", "use": "Complementa tus hábitos de bienestar" },
+      { "avoid": "Quema grasa", "use": "Complementa tu rutina de alimentación y actividad física" },
+      { "avoid": "Regula el azúcar en sangre", "use": "Eliminar esta afirmación si no está expresamente autorizada" },
+      { "avoid": "Elimina los calambres", "use": "Priorizar el beneficio autorizado sobre la función muscular" },
+      { "avoid": "Quita el dolor de las articulaciones", "use": "Favorece el bienestar articular" },
+      { "avoid": "Desinflama las articulaciones", "use": "Favorece el bienestar articular" },
+      { "avoid": "Elimina el desgaste articular", "use": "Contribuye al cuidado de las articulaciones" },
+      { "avoid": "Regenera los cartílagos", "use": "Contribuye al mantenimiento de las articulaciones" },
+      { "avoid": "Cura el insomnio", "use": "Favorece la calidad del descanso" },
+      { "avoid": "Elimina el cansancio mental", "use": "Favorece el bienestar mental" },
+      { "avoid": "Recupera la memoria", "use": "Ayuda a mejorar la memoria" },
+      { "avoid": "Elimina el estrés", "use": "Favorece el bienestar mental" },
+      { "avoid": "Cura la ansiedad", "use": "Eliminar la afirmación terapéutica" },
+      { "avoid": "Previene el Alzheimer", "use": "Eliminar la afirmación preventiva" },
+      { "avoid": "Detiene el envejecimiento", "use": "Contribuye al cuidado frente al estrés oxidativo" },
+      { "avoid": "Regenera las células", "use": "Destacar la acción antioxidante, si está autorizada" },
+      { "avoid": "Elimina los radicales libres", "use": "Contribuye a la protección frente al estrés oxidativo" },
+      { "avoid": "Elimina las arrugas", "use": "Ayuda a mejorar la apariencia de las líneas de expresión" },
+      { "avoid": "Elimina la flacidez", "use": "Favorece la firmeza de la piel" },
+      { "avoid": "Rejuvenece la piel", "use": "Favorece una apariencia más joven" },
+      { "avoid": "Elimina las manchas", "use": "Ayuda a mejorar la apariencia de las manchas" },
+      { "avoid": "Regula la flora intestinal", "use": "Contribuye al equilibrio de la flora intestinal" },
+      { "avoid": "Cura el estreñimiento", "use": "Favorece el bienestar digestivo" },
+      { "avoid": "Limpia el organismo", "use": "Contribuye al bienestar general" },
+      { "avoid": "Elimina las toxinas", "use": "Evitar la afirmación de desintoxicación" }
+    ],
+    "commercialPromiseReplacements": [
+      { "avoid": "Resultados garantizados", "use": "Complementa tu rutina de bienestar" },
+      { "avoid": "Resultados inmediatos", "use": "Incorpóralo a tu rutina diaria" },
+      { "avoid": "Resultados permanentes", "use": "Haz del bienestar un hábito" },
+      { "avoid": "Efectividad del 100 %", "use": "Fórmula desarrollada para complementar tu bienestar" },
+      { "avoid": "Sin efectos secundarios", "use": "Consulta las recomendaciones de consumo" },
+      { "avoid": "No tiene contraindicaciones", "use": "Consulta las precauciones de consumo" },
+      { "avoid": "Apto para todo el mundo", "use": "Productos naturales: consulta a tu médico si es adecuado para ti" },
+      { "avoid": "Producto milagroso", "use": "Fórmula especializada" },
+      { "avoid": "Fórmula mágica", "use": "Fórmula de ingredientes seleccionados" },
+      { "avoid": "El mejor del mercado", "use": "Destacar sus características diferenciales comprobables" },
+      { "avoid": "Más efectivo que otros productos", "use": "Destacar su composición y concentración" },
+      { "avoid": "Se absorbe al 100 %", "use": "Destacar su formulación, sin garantizar la absorción" },
+      { "avoid": "Científicamente comprobado", "use": "Respaldado por estudios, cuando existan y sean aplicables" },
+      { "avoid": "Recomendado por todos los médicos", "use": "Evitar generalizaciones sin respaldo" },
+      { "avoid": "Aprobado por el INVIMA", "use": "Cuenta con registro sanitario INVIMA, cuando corresponda" },
+      { "avoid": "100 % natural", "use": "Elaborado con ingredientes de origen natural, si corresponde" }
+    ],
+    "consumerExpressionReplacements": [
+      { "avoid": "¿Sufres de mala memoria?", "use": "Tu memoria también merece cuidados" },
+      { "avoid": "¿Tienes problemas hormonales?", "use": "El bienestar hormonal también importa" },
+      { "avoid": "¿Sufres de dolor articular?", "use": "Cuida tus articulaciones cada día" },
+      { "avoid": "¿No puedes dormir?", "use": "Dormir bien es parte de tu bienestar" },
+      { "avoid": "¿Estás envejeciendo?", "use": "Cuida tu bienestar en cada etapa de la vida" },
+      { "avoid": "¿Tienes sobrepeso?", "use": "Construye hábitos saludables" },
+      { "avoid": "¿Te ves vieja?", "use": "Realza tu belleza natural" },
+      { "avoid": "¿Estás cansada de tus arrugas?", "use": "Dale a tu piel el cuidado que merece" },
+      { "avoid": "¿Tu metabolismo es lento?", "use": "Dale importancia a tu bienestar metabólico" },
+      { "avoid": "¿No puedes controlar tus antojos?", "use": "El equilibrio también comienza con tus hábitos" },
+      { "avoid": "¿Te avergüenza tu cuerpo?", "use": "Siéntete bien contigo misma" }
+    ]
+  }
 }
