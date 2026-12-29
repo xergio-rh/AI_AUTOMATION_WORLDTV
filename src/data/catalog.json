@@ -249,7 +249,7 @@
       "productType": "Bienestar WorldTV",
       "url": "https://www.worldtv.com.co/products/serum-facil-con-formula-unica-con-vitamina-c",
       "tags": [],
-      "description": "✨ Redescubre la luminosidad de tu piel Tu piel cuenta tu historia, pero no tiene por qué reflejar el paso del tiempo antes de que tú lo decidas. Serum Facial Vitamina C combina Vitamina C, Ácido Hialurónico y Vitamina E en una fórmula diseñada para acompañar tu rutina diaria de cuidado facial. Su textura ligera se absorbe fácilmente, ayudando a hidratar, revitalizar y devolverle a la piel una apariencia más luminosa, uniforme y saludable. Cada gota es una invitación a cuidar de ti, a regalarte unos minutos frente al espejo y a sentir la confianza que nace cuando tu piel luce fresca, hidratada y radiante.",
+      "description": "✨ Redescubre la luminosidad de tu piel Tu piel cuenta tu historia, pero no tiene por qué reflejar el paso del tiempo antes de que tú lo decidas. Serum Facial Vitamina C combina Vitamina C, Ácido Hialurónico y Vitamina E en una fórmula diseñada para acompañar tu rutina diaria de cuidado facial. Su textura ligera se absorbe fácilmente, ayudando a hidratar, revitalizar y devolverle a la piel una apariencia más luminosa, uniforme y radiante. Cada gota es una invitación a cuidar de ti, a regalarte unos minutos frente al espejo y a sentir la confianza que nace cuando tu piel luce fresca, hidratada y radiante.",
       "variants": [
         {
           "title": "Una Unidad",
@@ -391,7 +391,7 @@
       "productType": "Bienestar WorldTV",
       "url": "https://www.worldtv.com.co/products/resveratrol-500-ml-formula-unica",
       "tags": [],
-      "description": "Fórmula líquida con resveratrol, colágeno hidrolizado, biotina y fibra prebiótica. Proteger tu corazón y mente es el primer paso hacia una vida plena y saludable Resveratrol es una bebida funcional líquida que combina este potente antioxidante con colágeno hidrolizado, biotina y fibra prebiótica. Su fórmula está diseñada para apoyar la salud cardiovascular, proteger las células del daño oxidativo y contribuir al cuidado de la piel y el cabello. Con ingredientes naturales como uvas, ciruelas y cacahuates, y sin azúcares añadidos, es una opción práctica y deliciosa para quienes desean sentirse protegidos desde adentro.",
+      "description": "Fórmula líquida con resveratrol, colágeno hidrolizado, biotina y fibra prebiótica. Cuidar tu corazón y mente es el primer paso hacia una vida plena y de bienestar Resveratrol es una bebida funcional líquida que combina este potente antioxidante con colágeno hidrolizado, biotina y fibra prebiótica. Su fórmula está diseñada para apoyar el bienestar cardiovascular, proteger las células del daño oxidativo y contribuir al cuidado de la piel y el cabello. Con ingredientes naturales como uvas, ciruelas y cacahuates, y sin azúcares añadidos, es una opción práctica y deliciosa para quienes desean sentirse protegidos desde adentro.",
       "variants": [
         {
           "title": "Una Unidad",
@@ -680,12 +680,14 @@
       "Nutrición"
     ],
     "strictProhibitions": [
+      "NUNCA hablar de 'salud' ni usar la palabra 'salud'; enfocar SIEMPRE la comunicación exclusivamente en 'bienestar'.",
       "NUNCA usar 'cura', 'sana', 'previene enfermedades', 'cura la ansiedad', 'previene el Alzheimer', 'elimina las toxinas', 'elimina la flacidez', 'rejuvenece la piel'.",
       "NUNCA prometer 'sin efectos secundarios', 'no tiene contraindicaciones', 'el mejor del mercado', 'más efectivo que otros productos', 'se absorbe al 100 %', 'científicamente comprobado' (salvo estudios aplicables) ni 'recomendado por todos los médicos'.",
       "NUNCA afirmar 'regula el azúcar en sangre' ni 'elimina los calambres' si no está expresamente autorizado; priorizar el beneficio autorizado sobre la función muscular.",
       "Evitar señalar directamente condiciones personales de salud o generar inseguridades en el cliente."
     ],
     "generalReplacements": [
+      { "avoid": "Salud", "use": "Bienestar" },
       { "avoid": "Alivia", "use": "Ayuda a mejorar" },
       { "avoid": "Elimina", "use": "Ayuda a disminuir" },
       { "avoid": "Quita", "use": "Ayuda a reducir" },
