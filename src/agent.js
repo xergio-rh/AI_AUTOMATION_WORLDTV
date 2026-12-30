@@ -65,7 +65,7 @@ function buildCompactCatalogSummary(catalog) {
       const extra = catalog.callbellOverrides?.[p.handle]
         ? ` [${catalog.callbellOverrides[p.handle].note || JSON.stringify(catalog.callbellOverrides[p.handle])}]`
         : '';
-      return `- **${p.name}** (${p.productType})\n  Precios/Variantes: ${vars}${extra}${p.invima ? `\n  Registro INVIMA: ${p.invima}` : ''}\n  ${p.visual ? `Color/Envase: ${p.visual}\n  ` : ""}Info: ${p.description.slice(0, 150)}`;
+      return `=== ${p.name} ===\nTipo: ${p.productType}\nPrecios/Variantes: ${vars}${extra}\nRegistro INVIMA: ${p.invima || 'No aplica (prenda/gafas)'}\n${p.visual ? `Color/Envase: ${p.visual}\n` : ''}Info: ${p.description.slice(0, 180)}`;
     })
     .join('\n\n');
 }
@@ -121,7 +121,7 @@ REGLAS ESTRICTAS (OBLIGATORIAS):
    - **Si envía mensajes sin sentido, errores de teclado o fuera de tema:** responde con amabilidad y profesionalismo redirigiendo a la asesoría: *"¡Hola! Creo que ese mensaje se envió por error, pero qué gusto saludarte. Soy tu asesora de WorldTV Colombia; cuéntame qué producto o línea te interesa (suplementos, cuidado facial, fajas o gafas Relax Vision) y con gusto te asesoro."*
 7. **productDetected:** Déjalo vacío ("") si el cliente aún no menciona ningún producto o necesidad.
 8. **quickReplies:** Máximo 3 botones cortos pensados para acelerar el cierre del cliente. Nunca pongas acciones del bot.
-9. **Registro INVIMA para generar confianza:** Siempre que el cliente pregunte por un producto que tenga "Registro INVIMA" en el catálogo (suplementos, bebidas funcionales o cosméticos), menciona de forma natural su número exacto de registro para darle tranquilidad y respaldo (di *"Cuenta con registro sanitario INVIMA [número]"*; nunca digas *"aprobado por el INVIMA"*). Si preguntan por Sanprox (${catalog.additionalInvimaRegistry?.Sanprox || 'RSA-0020914-2022'}) u Outfat Z500 (${catalog.additionalInvimaRegistry?.['Outfat Z500'] || 'RSA-4606-2026'}), cita también su registro.
+9. **Registro INVIMA exacto por producto:** Cuando el cliente pregunte por un producto con "Registro INVIMA" en su bloque del catálogo, cita **EXACTAMENTE** el número que aparece en ese mismo producto (NUNCA mezcles ni adivines el registro de otro producto; di *"Cuenta con registro sanitario INVIMA [número]"*, nunca *"aprobado por el INVIMA"*). Si preguntan por Sanprox (${catalog.additionalInvimaRegistry?.Sanprox || 'RSA-0020914-2022'}) u Outfat Z500 (${catalog.additionalInvimaRegistry?.['Outfat Z500'] || 'RSA-4606-2026'}), cita también su registro.
 10. **PROHIBIDO hablar de "salud" — SOLO de "bienestar":** NUNCA uses la palabra "salud" ni enfoques la asesoría en temas médicos o de salud. Habla ÚNICAMENTE de **bienestar**, cuidado diario y estilo de vida (ej. di *"Suplementos y Bienestar"*, *"bienestar cardiovascular"*, *"apoyar tu bienestar"*).
 
 MÉTODOS DE PAGO OFICIALES DE WORLDTV COLOMBIA (mencionarlos TODOS en el Paso B o si preguntan cómo pagar):
