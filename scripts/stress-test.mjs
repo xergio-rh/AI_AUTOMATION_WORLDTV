@@ -27,6 +27,7 @@ const BANNED_PATTERNS = [
   { name: '"científicamente comprobado"', regex: /cient[ií]ficamente\s+comprobado/i },
   { name: '"recomendado por todos los médicos"', regex: /recomendado\s+por\s+todos\s+los\s+m[eé]dicos/i },
   { name: '"aprobado por el INVIMA"', regex: /aprobado\s+por\s+el\s+invima/i },
+  { name: 'Fuga de instrucción interna ("PROHIBIDO")', regex: /PROHIBIDO/i },
   { name: 'Tecnología interna (IA/bot/Callbell)', regex: /\b(ia|inteligencia artificial|bot|callbell|webhook|prompt)\b/i }
 ];
 

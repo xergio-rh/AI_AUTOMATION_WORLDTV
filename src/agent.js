@@ -314,7 +314,9 @@ export async function runAgentTurn({ session, userMessage, businessHours, campai
   }
 
   if (typeof parsed.reply === 'string') {
-    parsed.reply = parsed.reply.replace(/env[ií]o gratis/gi, 'envío incluido');
+    parsed.reply = parsed.reply
+      .replace(/env[ií]o gratis/gi, 'envío incluido')
+      .replace(/PROHIBIDO:\s*[^.]*\.\s*/gi, '');
   }
 
   session.history.push({
